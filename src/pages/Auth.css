@@ -1,0 +1,91 @@
+/* Poore page ka background gradient */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: linear-gradient(to right, #fce4ec, #f3e5f5); /* Light pink to light purple */
+}
+
+/* White Card Design */
+.auth-card {
+  background: white;
+  padding: 50px 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+  width: 380px;
+  text-align: center;
+}
+
+.auth-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.welcome-text {
+  color: #ba68c8; /* Purple heading */
+  font-size: 28px;
+  margin-bottom: 35px;
+  font-weight: 600;
+}
+
+.input-field {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-field label {
+  display: block;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #fff;
+  transition: border 0.3s;
+}
+
+.input-field input:focus {
+  outline: none;
+  border: 1px solid #ba68c8;
+}
+
+/* Image jisa Gradient Button */
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to right, #ba68c8, #f06292);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  box-shadow: 0 4px 15px rgba(186, 104, 200, 0.3);
+}
+
+.auth-btn:hover {
+  opacity: 0.9;
+}
+
+.auth-footer {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #666;
+}
+
+.auth-footer a {
+  color: #e2c0e7;
+  text-decoration: none;
+  font-weight: bold;
+}

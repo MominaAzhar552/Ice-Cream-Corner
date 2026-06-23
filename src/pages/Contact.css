@@ -1,0 +1,78 @@
+.contact-main-wrapper {
+  background-color: #f3e5f5 !important; /* Purple Background */
+  min-height: 100vh !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 40px 20px !important;
+}
+
+.contact-styled-card {
+  background: white !important;
+  padding: 40px !important;
+  border-radius: 20px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+  width: 100% !important;
+  max-width: 600px !important;
+  text-align: center !important;
+}
+
+.title-text {
+  color: #4a148c !important;
+  font-size: 2.5rem !important;
+  margin-bottom: 10px !important;
+  font-weight: bold !important;
+}
+
+.subtitle-text {
+  color: #7b1fa2 !important;
+  margin-bottom: 30px !important;
+}
+
+.input-row {
+  display: flex !important;
+  gap: 15px !important;
+  margin-bottom: 20px !important;
+}
+
+.field-style {
+  width: 100% !important;
+  padding: 12px 15px !important;
+  border: 1px solid #e1bee7 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+}
+
+.textarea-style {
+  width: 100% !important;
+  height: 120px !important;
+  padding: 12px 15px !important;
+  border: 1px solid #e1bee7 !important;
+  border-radius: 8px !important;
+  margin-bottom: 25px !important;
+  resize: none !important;
+}
+
+.submit-purple-btn {
+  background-color: #8e24aa !important;
+  color: white !important;
+  width: 100% !important;
+  padding: 15px !important;
+  border: none !important;
+  border-radius: 30px !important;
+  font-size: 1.1rem !important;
+  font-weight: bold !important;
+  cursor: pointer !important;
+  transition: 0.3s !important;
+}
+
+.submit-purple-btn:hover {
+  background-color: #7b1fa2 !important;
+  transform: scale(1.02) !important;
+}
+
+.location-details {
+  margin-top: 30px !important;
+  color: #4a148c !important;
+  font-size: 0.95rem !important;
+}

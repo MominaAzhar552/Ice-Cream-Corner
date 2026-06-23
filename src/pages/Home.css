@@ -1,0 +1,86 @@
+/* Container Background */
+.home-container {
+  background-color: #d694c2; /* Light Purplish Theme */
+  min-height: 100vh;
+}
+
+/* Hero Section Alignment */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  background-color: #f3e5f5;
+}
+
+.text-area {
+  flex: 1;
+}
+
+.main-title {
+  color: #7a326e; /* Dark Purple */
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* IMAGE SIZE FIX: Ye image ko control karega */
+.image-area {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 550px; /* Image ab bohat bari nahi hogi */
+  height: auto;
+  object-fit: contain;
+}
+
+/* BUTTON DESIGN: Purplish & Rounded */
+.order-btn {
+  background-color: #ca548b;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 20px;
+}
+
+.order-btn:hover {
+  background-color: #7b1fa2;
+  transform: scale(1.05);
+}
+
+/* Info Section Styling */
+.info-sections-bg {
+  background: linear-gradient(to right, #e0cadd, #eed2e3, #bea5b3); 
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.info-content h2 {
+  color: #ac608f;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.info-content p {
+  color: #8a426c;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+/* Footer Bar */
+.bottom-bar {
+  background-color: #ebe1e4;
+  color: #91536e;
+  text-align: center;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,63 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background-color: #eebfe6; /* Light Pink Background */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: #880e4f; /* Dark Pink/Maroon color */
+}
+
+.navbar-logo img {
+  height: 50px; /* Aap isay 40px ya 60px bhi kar sakti hain zarurat ke mutabiq */
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #ad1457;
+  font-size: 18px;
+}
+
+.signin-btn a {
+  color: #ad1457;
+}
+.navbar-logo a {
+  text-decoration: none;
+  color: inherit; /* Is se text ka rang wahi rahega jo pehle tha */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ad1457;
+  font-weight: 500;
+  padding: 5px 10px;
+}
+
+/* Agar koi border ya box aa raha hai to usey yahan se remove karein */
+.nav-links a:focus, .nav-links a:active {
+  outline: none;
+  border: none;
+}
